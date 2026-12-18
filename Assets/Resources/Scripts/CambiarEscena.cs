@@ -3,9 +3,9 @@ using UnityEngine.SceneManagement;
 
 public class CambiarEscena : MonoBehaviour
 {
-    //Función para ir a la escena de gameplay
-    public void IrGameplay()
+   
+    public void IrAEscena(string nombreEscena)
     {
-        SceneManager.LoadScene("Gameplay");
+        SceneManager.LoadScene(nombreEscena);
     }
 }
